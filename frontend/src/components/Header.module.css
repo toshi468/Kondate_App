@@ -1,0 +1,15 @@
+.Header{
+    display: flex;
+    margin: 0.5rem;
+    padding: 1rem;
+    background-color: rgb(252, 187, 66);
+    box-shadow: 2px 2px 100px 10px rgba(216, 207, 25, 0.5);
+}
+
+.Hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
